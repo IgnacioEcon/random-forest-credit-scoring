@@ -42,10 +42,26 @@ st.write(
     "clasifica el nivel de riesgo del cliente para apoyar la toma de decisiones crediticias."
 )
 
-# Muestra la imagen centrada o a buen tamaño
 st.image("taiwan.PNG", use_container_width=True)
 
 st.markdown("[🔗 Ver código en GitHub](https://github.com/IgnacioEcon/random-forest-credit-scoring)")
 
 st.markdown("---")
 
+# --- Contacto ---
+st.header("📬 Contacto")
+st.write(
+    "Si querés ponerte en contacto conmigo para oportunidades laborales, "
+    "proyectos o colaborar en análisis cuantitativo, podés encontrarme en:"
+)
+
+col_contact1, col_contact2, col_contact3 = st.columns(3)
+
+with col_contact1:
+    st.markdown("[📧 Mi Email](mailto:ignaciodelbianco12@gmail.com)")
+
+with col_contact2:
+    st.markdown("[💼 Mi Perfil de LinkedIn](https://www.linkedin.com/in/ignaciodelbianco)")
+
+with col_contact3:
+    st.markdown("[📂 Mi Usuario de GitHub](https://github.com/IgnacioEcon)")
