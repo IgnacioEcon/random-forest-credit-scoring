@@ -44,7 +44,13 @@ st.write(
 
 st.image("taiwan.PNG", use_container_width=True)
 
-st.markdown("[🔗 Ver código en GitHub](https://github.com/IgnacioEcon/random-forest-credit-scoring)")
+col_proj1, col_proj2 = st.columns(2)
+
+with col_proj1:
+    st.markdown("[👉 **Probar la App Interactiva**](https://credit-scoring-taiwan.streamlit.app)")
+
+with col_proj2:
+    st.markdown("[💻 **Ver Código en GitHub**](https://github.com/IgnacioEcon/credit-scoring-taiwan)")
 
 st.markdown("---")
 
